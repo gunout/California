@@ -128,4 +128,6 @@ Real estate segment: affordable_growth
 <img width="5973" height="8261" alt="los_angeles_california_analysis" src="https://github.com/user-attachments/assets/43323266-1145-46ac-9efc-0abec35c6a9b" />
 
 
-PS : 
+PS: THIS SCRIPT GENERATES RESULTS IN .csv FORMAT (SPREADSHEET)
+
+By Gleaphe 2025 .
